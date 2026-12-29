@@ -1,0 +1,25 @@
+{
+  "about": "Settings for the daily README refresh. Publish again from README Templates to change them.",
+  "version": 1,
+  "template": "islet",
+  "readmeSha": "f82ca3624f845cb25dc20bfea3bfef557ada3801",
+  "fields": {
+    "name": "Derik James",
+    "headline": "B.Tech CSE Student at SJCET Palai",
+    "location": "Kerala, India",
+    "intro": "",
+    "now": "",
+    "website": "",
+    "email": "",
+    "links": [],
+    "sponsorBadge": true,
+    "featured": [
+      "machine-learning-lab",
+      "loan_default_data_leakage",
+      "ai_detector",
+      "lost-and-found-mvp"
+    ],
+    "sponsorWall": false,
+    "templateData": {}
+  }
+}
