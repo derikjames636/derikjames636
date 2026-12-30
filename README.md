@@ -1,7 +1,7 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/islet-hero-dark.svg">
-  <img alt="An isometric island for Derik James, made of 365 tiles, one per day of the last year: 47 contributions on 15 active days. The summit is the best day, 9 on 5 September 2026. Buildings stand for machine-learning-lab, loan_default_data_leakage, ai_detector, lost-and-found-mvp." src="./assets/islet-hero-light.svg" width="100%">
+  <img alt="An isometric island for Derik James, made of 365 tiles, one per day of the last year: 48 contributions on 15 active days. The summit is the best day, 9 on 5 September 2026. Buildings stand for ai_detector, loan_default_data_leakage, lost-and-found-mvp, machine-learning-lab." src="./assets/islet-hero-light.svg" width="100%">
 </picture>
 </p>
 
@@ -12,20 +12,20 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/islet-panel-dark.svg">
-  <img alt="Contributions by month: JAN 0, FEB 0, MAR 0, APR 1, MAY 0, JUN 0, JUL 6, AUG 1, SEP 24, OCT 5, NOV 0, DEC 10. Languages: Jupyter Notebook 91%, TypeScript 4%, CSS 2%, Python 1%, JavaScript 1%." src="./assets/islet-panel-light.svg" width="100%">
+  <img alt="Contributions by month: JAN 0, FEB 0, MAR 0, APR 1, MAY 0, JUN 0, JUL 6, AUG 1, SEP 24, OCT 5, NOV 0, DEC 11. Languages: Jupyter Notebook 91%, TypeScript 4%, CSS 2%, Python 1%, JavaScript 1%." src="./assets/islet-panel-light.svg" width="100%">
 </picture>
 </p>
 
 #### Landmarks
 
-- **[machine-learning-lab](https://github.com/derikjames636/machine-learning-lab)**  
-  <sub>Jupyter Notebook</sub>
-- **[loan_default_data_leakage](https://github.com/derikjames636/loan_default_data_leakage)**  
-  <sub>Jupyter Notebook</sub>
 - **[ai_detector](https://github.com/derikjames636/ai_detector)**  
   <sub>TypeScript</sub>
+- **[loan_default_data_leakage](https://github.com/derikjames636/loan_default_data_leakage)**  
+  <sub>Jupyter Notebook</sub>
 - **[lost-and-found-mvp](https://github.com/derikjames636/lost-and-found-mvp)**  
   <sub>JavaScript</sub>
+- **[machine-learning-lab](https://github.com/derikjames636/machine-learning-lab)**  
+  <sub>Jupyter Notebook</sub>
 
 <details>
 <summary><sub>How to read this</sub></summary>
