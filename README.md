@@ -12,7 +12,7 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/islet-panel-dark.svg">
-  <img alt="Contributions by month: JAN 0, FEB 0, MAR 0, APR 1, MAY 0, JUN 0, JUL 6, AUG 1, SEP 24, OCT 5, NOV 0, DEC 11. Languages: Jupyter Notebook 91%, TypeScript 4%, CSS 2%, Python 1%, JavaScript 1%." src="./assets/islet-panel-light.svg" width="100%">
+  <img alt="Contributions by month: FEB 0, MAR 0, APR 1, MAY 0, JUN 0, JUL 6, AUG 1, SEP 24, OCT 5, NOV 0, DEC 11, JAN 0. Languages: Jupyter Notebook 91%, TypeScript 4%, CSS 2%, Python 1%, JavaScript 1%." src="./assets/islet-panel-light.svg" width="100%">
 </picture>
 </p>
 

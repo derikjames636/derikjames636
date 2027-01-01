@@ -2,7 +2,7 @@
   "about": "Settings for the daily README refresh. Publish again from README Templates to change them.",
   "version": 1,
   "template": "islet",
-  "readmeSha": "1094779e92baaec6a652d8b38fa7c8cc9311482a",
+  "readmeSha": "8a15fd7e70d0ac1a06068cd8bbc821485cccb397",
   "fields": {
     "name": "Derik James",
     "headline": "B.Tech CSE Student at SJCET Palai",
